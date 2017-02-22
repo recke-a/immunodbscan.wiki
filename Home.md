@@ -1,6 +1,6 @@
 # immunodbscan
 ## Overview
-This program uses a CUDA based fast DBSCAN algorithm to identify and combine sequences of B or T cell receptors
+This program uses a CUDA based a fast DBSCAN algorithm to identify and combine sequences of B or T cell receptors
 into clonotypes.
 
 ## Installation
